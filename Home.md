@@ -1,7 +1,9 @@
-Headline
+The Stargazers are members of the _Intergalactic Alliance_ paving the way for peace and benevolence among all species. They are known for their enthusiasm for science, for their love of fun, and their dedication to education.
 
-Welcome to the publishing-wiki wiki!
+# Communication
 
-1.One
-2.Two
-3.Three
+Stargazers are fluent in **JavaScript**, so once you connect to their network, simply type in a message into their console.
+
+```js
+console.log("Take me to your leader");
+```
